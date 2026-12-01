@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polina Gordienko — Trustworthy ML Evaluation & Multi-Agent AI Control</title>
+<meta name="description" content="Polina Gordienko is a PhD researcher in Statistics at LMU Munich (MCML, relAI) working on trustworthy and multi-criteria evaluation of ML models and multi-agent AI control. First-author paper at NeurIPS 2026.">
+<meta name="author" content="Polina Gordienko">
+<link rel="canonical" href="https://polina-gordienko.de/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#F5F0E8">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://polina-gordienko.de/">
+<meta property="og:title" content="Polina Gordienko — Trustworthy ML Evaluation & Multi-Agent AI Control">
+<meta property="og:description" content="Polina Gordienko is a PhD researcher in Statistics at LMU Munich (MCML, relAI) working on trustworthy and multi-criteria evaluation of ML models and multi-agent AI control. First-author paper at NeurIPS 2026.">
+<meta property="og:image" content="https://polina-gordienko.de/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@_pgordienko_">
+<meta name="twitter:title" content="Polina Gordienko — Trustworthy ML Evaluation & Multi-Agent AI Control">
+<meta name="twitter:description" content="Polina Gordienko is a PhD researcher in Statistics at LMU Munich (MCML, relAI) working on trustworthy and multi-criteria evaluation of ML models and multi-agent AI control. First-author paper at NeurIPS 2026.">
+<meta name="twitter:image" content="https://polina-gordienko.de/share.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Polina Gordienko", "url": "https://polina-gordienko.de/", "image": "https://polina-gordienko.de/share.jpg", "jobTitle": "PhD Researcher in Statistics", "affiliation": [{"@type": "Organization", "name": "Ludwig Maximilian University of Munich"}, {"@type": "Organization", "name": "Munich Center for Machine Learning"}, {"@type": "Organization", "name": "Konrad Zuse School of Excellence in Reliable AI"}], "knowsAbout": ["Trustworthy AI evaluation", "Multi-criteria benchmarking", "Leaderboard robustness", "Multi-agent AI control", "Post-training", "AI safety", "Statistics"], "email": "mailto:mail@polina-gordienko.de", "sameAs": ["https://scholar.google.com/citations?user=DNgvp9QAAAAJ", "https://www.linkedin.com/in/polina-gordienko/", "https://github.com/polinamgordienko-glitch", "https://x.com/_pgordienko_", "https://www.instagram.com/_polinagordienko_/"]}</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared-editorial.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <div class="links"><a href="#research">Research</a><a href="#path">Path</a><a href="#talks">Talks &amp; press</a><a class="pill" href="cv.pdf">CV ↓</a></div>
+</div></nav>
+
+<header class="wrap hero">
+  <div>
+    <div class="eyebrow">ML Evaluation · Multi-Agent AI Control · RLHF &amp; Post&#8209;Training</div>
+    <h1>Polina<br><em>Gordienko</em></h1>
+    <p class="lede">Trustworthy evaluation of ML models and <em>multi-agent AI control.</em></p>
+    <p class="body">I work on trustworthy, multi-criteria evaluation of ML models, on multi-agent AI control and, most recently, on reinforcement learning from human feedback (RLHF). First-author paper at <strong>NeurIPS 2026</strong>. I'm doing my PhD in Statistics, supervised by Frauke Kreuter, at <strong>LMU Munich</strong>, the <strong><a class="inl" href="https://mcml.ai/">Munich Center for Machine Learning (MCML)</a></strong> and the <strong><a class="inl" href="https://zuseschoolrelai.de/">Konrad Zuse School of Excellence in Reliable AI (relAI)</a></strong>.</p>
+    <div class="cta">
+      <a class="btn dark" href="cv.pdf">CV</a>
+      <a class="btn" href="mailto:mail@polina-gordienko.de">Email</a>
+      <div class="icons"><a href="https://scholar.google.com/citations?user=DNgvp9QAAAAJ">Scholar</a><a href="https://www.linkedin.com/in/polina-gordienko/">LinkedIn</a><a href="https://x.com/_pgordienko_">X</a><a href="https://www.instagram.com/_polinagordienko_/">Instagram</a><a href="https://github.com/polinamgordienko-glitch">GitHub</a></div>
+    </div>
+  </div>
+  <div class="portrait">
+    <div class="frame"><div class="arch">
+      <img src="photos-web/hero-cloister.jpg" alt="Polina Gordienko">
+    </div></div>
+    
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="aff">
+    <a href="https://www.lmu.de/en/">LMU Munich</a><a href="https://mcml.ai/">MCML</a><a href="https://zuseschoolrelai.de/">relAI <small>Zuse School</small></a><a href="https://www.ox.ac.uk/">Oxford <small>visiting 2026</small></a><a href="https://www.stanford.edu/">Stanford <small>visiting 2027</small></a>
+  </div>
+</div>
+
+<section id="research" class="wrap">
+  <div class="sec-head">
+    <h2><span class="n">01 — RESEARCH</span>Trustworthy <em>evaluation</em></h2>
+    <p>I study how model performance across many tasks and criteria should be aggregated into a leaderboard, and when the resulting rankings are coherent, stable as the set of models changes, and robust to benchmark gaming.</p>
+  </div>
+
+  <article class="paper">
+    <div class="thumb"><img src="figures/rig-benchmark.svg" alt="Figure: how many benchmark tasks must be included in training to top the leaderboard, by aggregation rule"></div>
+    <div>
+      <span class="badge">NeurIPS 2026 · First author</span>
+      <h3>How Hard Is It to Rig a Benchmark? A Social Choice Analysis of Leaderboard Robustness</h3>
+      <div class="authors"><b>Polina Gordienko</b>, Georg Schollmeyer, Frauke Kreuter, Christoph Jansen</div>
+      <p class="tl">How many tasks would you have to train on to make your model #1? We show that benchmark-specific training is a form of election manipulation, with datasets as voters and models as candidates, and compute that number exactly for any benchmark. On BIG-Bench Hard: 13 of 24 under the arithmetic mean, 22 of 24 under mean win rate. Same models, same scores, almost twice as hard to game.</p>
+      <div class="plinks"><a href="https://arxiv.org/abs/2605.23628">Paper</a><a href="https://github.com/polinamgordienko-glitch/How-Hard-Is-It-to-Rig-a-Benchmark-A-Social-Choice-Analysis-of-Leaderboard-Robustness">Code</a></div>
+    </div>
+  </article>
+
+  <article class="paper">
+    <div class="thumb"><img src="figures/beyond-arrow.svg" alt="Figure: model rankings under different HELM metrics"></div>
+    <div>
+      <span class="badge ghost">Preprint · 2026</span>
+      <h3>Beyond Arrow: From Impossibility to Possibility in Multi-Criteria Benchmarking</h3>
+      <div class="authors"><b>Polina Gordienko</b>, Christoph Jansen, Julian Rodemann, Georg Schollmeyer</div>
+      <p class="tl">How should we aggregate performance across multiple evaluation criteria, such as accuracy, efficiency or fairness, into one meaningful ranking of models? Rather than asking when aggregation fails, we ask under which structural conditions multi-criteria benchmarking can succeed, and test them on HELM MMLU.</p>
+      <div class="plinks"><a href="https://arxiv.org/abs/2602.07593">Paper</a><a href="https://github.com/polinamgordienko-glitch/Beyond-Arrow-From-Impossibility-to-Possibility-in-Multi-Criteria-Benchmarking">Code</a></div>
+    </div>
+  </article>
+  <p class="more">Also: <b>Consensus in Motion</b> (ECSQARU 2025). <a href="https://scholar.google.com/citations?user=DNgvp9QAAAAJ">All publications on Google Scholar →</a></p>
+</section>
+
+<section id="path" class="wrap">
+  <div class="sec-head wide">
+    <h2><span class="n">02 — PATH</span>Minsk → Munich <em>→ Oxford → Stanford</em></h2>
+    <p>Born in Siberia, raised in Minsk, at home in Munich since I was fifteen.</p>
+  </div>
+  <div class="tl">
+    <div class="ev"><div class="y">Minsk</div><h4>Nationally ranked junior tennis player</h4><p>Trained up to six hours a day while competing in maths and chemistry olympiads.</p></div>
+    <div class="ev"><div class="y">Age 15</div><h4>Moved to Germany on my own</h4><p>Taught myself German and French to win a place at a state boarding school in Munich.</p></div>
+    <div class="ev"><div class="y">2018</div><h4>1.0 Abitur</h4><p>The highest possible grade, and the German Mathematical Society's Abitur Prize for Mathematics.</p></div>
+    <div class="ev"><div class="y">2019</div><h4>Taught master's students in my first year</h4><p>Led the tutorial for a master's lecture at LMU Munich in my second semester.</p></div>
+    <div class="ev"><div class="y">2020</div><h4>Elected as Munich's youngest district councillor</h4><p>Vice Chair of the council and Chair of its Social and Education Policy Committee, 2020–2026.</p></div>
+    <div class="ev"><div class="y">2021</div><h4>Two bachelor's degrees</h4><p>Economics, and Philosophy with a minor in History, both at LMU Munich; Philosophy completed a semester early.</p></div>
+    <div class="ev"><div class="y">2024</div><h4>Two master's degrees, then a PhD</h4><p>MSc in Statistics and Data Science and MA in Philosophy, both at LMU Munich; then a PhD in Statistics.</p></div>
+    <div class="ev"><div class="y">2026</div><h4>Oxford</h4><p>Visiting doctoral researcher at the University of Oxford.</p></div>
+    <div class="ev"><div class="y">2027</div><h4>Stanford</h4><p>Incoming visiting doctoral researcher at Stanford University.</p></div>
+  </div>
+</section>
+
+<section id="moments" class="wrap moments-sec">
+  <div class="moments">
+    <figure><img src="photos-web/moment-tennis.jpg" alt="Polina as a junior tennis player in Minsk"><figcaption><b>Junior tennis</b>Minsk</figcaption></figure>
+    <figure><img src="photos-web/moment-speaking.jpg" alt="Polina speaking as a Munich district councillor"><figcaption><b>In elected office</b>Vice Chair, Munich district council, 2020–2026</figcaption></figure>
+    <figure><img src="photos-web/moment-award.jpg" alt="Receiving the Helene Weber Award"><figcaption><b>Helene Weber Award</b>Federal Ministry for Family Affairs, 2024</figcaption></figure>
+    <figure><img src="photos-web/moment-forum.jpg" alt="Speaking at the Oxford Frontier AI Forum"><figcaption><b>Oxford Frontier AI Forum</b>Debate speaker, 2026</figcaption></figure>
+  </div>
+  <p class="off"><b>Beyond research:</b> cello (two years in a school symphony orchestra), running (in my age group: 3rd at the 2018 Munich Marathon, 2nd at the 2018 Tegernsee Half Marathon), and five years of volunteering in senior care in Munich.</p>
+</section>
+
+<section id="recognition" class="wrap">
+  <div class="sec-head"><h2><span class="n">03 — RECOGNITION</span>Honours &amp; awards</h2><p></p></div>
+  <div class="rec">
+    <div><span><h5>PhD Scholarship · Studienstiftung des deutschen Volkes</h5><small>Germany's largest and most prestigious academic scholarship foundation</small></span><span class="y">2025</span></div>
+    <div><span><h5>PhD &amp; Student Scholarships · Friedrich-Ebert-Stiftung</h5><small>Germany's oldest political foundation; scholarships for academic excellence and social engagement</small></span><span class="y">2019, 2024</span></div>
+    <div><span><h5>Helene Weber Award</h5><small>Nationwide, cross-party award honouring 15 outstanding women in politics · Federal Ministry for Family Affairs</small></span><span class="y">2024</span></div>
+    <div><span><h5>Abitur Prize for Mathematics</h5><small>German Mathematical Society</small></span><span class="y">2018</span></div>
+    <div><span><h5>State Programmes for Gifted Students</h5><small>Highly selective; interdisciplinary seminars and weekly university courses at LMU Munich alongside school · Bavarian State Ministry</small></span><span class="y">2015, 2016</span></div>
+    <div><span><h5>Girls-for-Technology Award</h5><small>Siemens</small></span><span class="y">2016</span></div>
+  </div>
+</section>
+
+<section id="talks" class="wrap">
+  <div class="sec-head"><h2><span class="n">04 — TALKS &amp; PRESS</span>Speaking &amp; media</h2><p>Features in German print and TV on my path from Minsk to Munich; talks and explainers on AI.</p></div>
+  <div class="talks">
+    <div><b>Oxford Frontier AI Forum 2026</b><span>Invited debate speaker on AI risk, Mathematical Institute, Oxford</span></div>
+    <div><b>AI in under a minute</b><span>My explainer series on <a href="https://www.instagram.com/_polinagordienko_/">Instagram</a></span></div>
+  </div>
+  <div class="presslist">
+    <a href="https://www.spiegel.de/start/stipendium-der-friedrich-ebert-stiftung-voraussetzungen-bewerbung-foerderung-a-e539457c-0ee2-4bba-8e2d-96edf74ddab7"><b class="sp">DER SPIEGEL</b><span>Profile, 2021</span></a>
+    <a href="https://www.zeit.de/zett/2022-10/jugendwort-jahr-2022-jugendsprache"><b>ZEIT</b><span>Youth Word of the Year feature, 2022</span></a>
+    <a href="https://www.br.de/extra/respekt/antislawismus-anti-osteuropaeischer-rassismus-100.html"><b>Bayerischer Rundfunk</b><span>RESPEKT documentary, 2023</span></a>
+    <a href="https://www.youtube.com/watch?v=HdaV1X4VoVo"><b>Deutsche Welle</b><span>DW Belarus documentary, 2023</span></a>
+    <a href="https://www.abendzeitung-muenchen.de/muenchen/polina-gordienko-in-muenchen-liegt-freiheit-in-der-luft-art-558567"><b><i>Abendzeitung</i></b><span>Feature &amp; interview, 2020</span></a>
+  </div>
+</section>
+
+
+<footer class="wrap">
+  <h2>Contact<br><a href="mailto:mail@polina-gordienko.de">mail@polina-gordienko.de</a></h2>
+  <div class="foot"><span>© 2026 Polina Gordienko · Munich</span><span><a href="https://scholar.google.com/citations?user=DNgvp9QAAAAJ">Scholar</a> · <a href="https://www.linkedin.com/in/polina-gordienko/">LinkedIn</a> · <a href="https://github.com/polinamgordienko-glitch">GitHub</a> · <a href="https://x.com/_pgordienko_">X</a> · <a href="https://www.instagram.com/_polinagordienko_/">Instagram</a></span></div>
+</footer>
+</body>
+</html>
