@@ -254,3 +254,13 @@ nav .wrap{justify-content:flex-end}
 /* contact: heading large, email calmer */
 footer h2 a{font-size:.46em;letter-spacing:-.5px;display:inline-block;margin-top:14px}
 @media (max-width:700px){ footer h2 a{font-size:24px} }
+
+/* press names set in typefaces close to each outlet's real masthead */
+.presslist b{height:34px;display:flex;align-items:flex-end;white-space:nowrap;margin-bottom:9px;line-height:1}
+.presslist b.m-spiegel{font-family:"Zilla Slab",Rockwell,serif;font-weight:700;font-size:25px;letter-spacing:-.005em}
+.presslist b.m-zeit{font-family:Cinzel,"Times New Roman",serif;font-weight:700;font-size:25px;letter-spacing:-.01em}
+.presslist b.m-br{font-family:"Source Sans 3",Arial,sans-serif;font-weight:700;font-size:32px;letter-spacing:-.02em}
+.presslist b.m-dw{font-family:"Source Sans 3",Arial,sans-serif;font-weight:700;font-size:18px;letter-spacing:.09em}
+.presslist b.m-az{font-size:31px}
+.presslist span{display:block;line-height:1.5}
+@media (max-width:700px){ .presslist b.m-spiegel,.presslist b.m-zeit{font-size:23px} .presslist b.m-dw{font-size:15px;letter-spacing:.07em} }
